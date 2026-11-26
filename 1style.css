@@ -192,7 +192,7 @@ body {
 /* Home Section */
 .home {
     height: 80vh;
-    background-image: url('image/homee.jpg'); /* Masukkan file gambar kamu di sini */
+    background-image: url('homee.jpg'); /* Masukkan file gambar kamu di sini */
     background-size: cover;
     background-position: center;
     position: relative;
@@ -1005,7 +1005,7 @@ body {
    ========================================== */
 .hero-tentang {
     height: 70vh; /* Tinggi section 60% layar */
-    background:url('image/about.png'); /* Ganti dengan nama file gambarmu */
+    background:url('about.png'); /* Ganti dengan nama file gambarmu */
     background-size: cover;
     background-position: center;
     display: flex;
@@ -1057,7 +1057,7 @@ body {
         padding-left: 5%;
         height: 40vh;
         background: linear-gradient(to bottom, rgba(255,255,255,0.8), transparent), 
-                    url('image/about.png');
+                    url('about.png');
     }
     .hero-content h1 {
         font-size: 2.5rem;
