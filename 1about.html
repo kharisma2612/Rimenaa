@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rimena Journey</title>
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rimena Journey</title>
+  
+  <!-- KODE UNTUK MUNCULKAN LOGO DI TAB BROWSER (FAVICON) -->
+  <link rel="icon" type="image/png" href="image/logo.png">
+
+  <!-- Link CSS & Font Kamu -->
+  <link rel="stylesheet" href="1style.css">
+  ...
+</head>
+  <link rel="stylesheet" href="1style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="image/logo.png" alt="Rimena Journey Logo">
+      </div>
+
+      <!-- Hamburger Button (Mobile Only) -->
+      <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="1index.html" >Home</a></li>
+        <li><a href="1about.html" class="active">About</a></li>
+        <li><a href="1service.html">Services</a></li>
+      </ul>
+
+        <a href="https://wa.me/6282379897898" class="btn-konsultasi-blue" target="_blank" aria-label="Konsultasi Gratis via WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i> 
+          <span class="btn-text">Konsultasi Gratis</span>
+        </a>
+    </nav>
+  </header>
+
+  <section class="hero-tentang">
+            <div class="hero-content reveal">
+                  <h1>About</h1>
+                  <nav class="breadcrumb">
+                  <a href="1index.html">Home</a> <span> > </span> <p>Tentang Kami</p>
+                  </nav>
+            </div>
+  </section>
+
+  <!-- SECTION: WHO WE ARE -->
+  <section class="who-section">
+    <div class="who-container reveal">
+      
+      <!-- Visual Side (Gambar + Quote Overlay) -->
+      <div class="who-visual">
+        <div class="who-backdrop"></div>
+        <div class="who-image-card">
+          <img src="image/kabah.jpg" alt="Kaaba Mecca" />
+          
+          <!-- Quote Box Floating Overlay -->
+          <div class="who-quote-card">
+            <p class="quote-text">
+              <strong>"Sempurnakanlah ibadah haji dan umroh karena Allah."</strong><br>
+              <span class="quote-surah">— QS. Al-Baqarah: 196 —</span>
+            </p>
+            <p class="quote-sub">
+              Bersama kami, melangkah menuju Baitullah dengan pelayanan amanah dan penuh kenyamanan.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Side -->
+      <div class="who-content">
+        <div class="who-header">
+          <h2>Who we are</h2>
+          <div class="who-title-underline"></div>
+        </div>
+
+        <div class="who-text">
+          <p>
+            <strong>RIMENA JOURNEY</strong> hadir sebagai mitra strategis B2B dalam penyelenggaraan perjalanan ibadah dan wisata religi global. Kami mengombinasikan keahlian tim profesional dengan ketulusan layanan untuk menghadirkan perjalanan spiritual yang aman, nyaman, dan berkesan bagi setiap mitra kami.
+          </p>
+          <p>
+            Kami berkomitmen membangun ekosistem layanan perjalanan ibadah yang terpercaya, transparan, dan berkelanjutan, guna memastikan setiap mitra dan jamaah mendapatkan pengalaman terbaik di Tanah Suci.
+          </p>
+        </div>
+      </div>
+
+    </div>
+    
+    <!-- Garis Pemisah Bawah -->
+    <hr class="who-divider" />
+  </section>
+
+  <!-- SECTION: VISI & MISI TAB SWITCHER -->
+  <section class="vm-tab-section">
+    <div class="vm-tab-container reveal">
+      
+      <!-- Title & Tagline -->
+      <div class="vm-header">
+        <div class="vm-title-badge">Visi & Misi</div>
+        <h2 class="vm-tagline">
+          Menghadirkan <span class="highlight-cyan">Serenity</span> dalam setiap langkah & <span class="highlight-cyan">Bliss</span> dalam setiap doa;
+        </h2>
+      </div>
+
+      <!-- Tab Buttons (Hover / Click) -->
+      <div class="vm-buttons-wrapper">
+        <button class="vm-btn active" data-tab="visi">Visi</button>
+        <button class="vm-btn" data-tab="misi">Misi</button>
+        <!-- <button class="vm-btn" data-tab="fasilitas">Fasilitas</button> -->
+      </div>
+
+      <!-- Area Konten Interaktif -->
+      <div class="vm-content-area">
+        
+        <!-- Content 1: VISI PERUSAHAAN KAMI (Grid 3x2) -->
+        <div class="vm-content-item active" id="content-visi">
+          <h3 class="vm-content-title visi-title">Visi Perusahaan Kami</h3>
+          
+          <div class="visi-grid">
+            <div class="visi-card">
+              <h4>BLISS <span class="dot">•</span></h4>
+              <p>Kebahagiaan mendalam yang dirasakan selama perjalanan</p>
+            </div>
+            <div class="visi-card">
+              <h4>LEGACY <span class="dot">•</span></h4>
+              <p>Kenangan yang akan diwariskan dan abadi</p>
+            </div>
+            <div class="visi-card">
+              <h4>ESSENCE <span class="dot">•</span></h4>
+              <p>Inti dari pengalaman terbaik perjalanan</p>
+            </div>
+            <div class="visi-card">
+              <h4>Serenity <span class="dot">•</span></h4>
+              <p>Ketenangan hati selama ibadah atau wisata</p>
+            </div>
+            <div class="visi-card">
+              <h4>ELEVATE <span class="dot">•</span></h4>
+              <p>Meningkatkan kualitas pengalaman perjalanan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content 2: MISI PERUSAHAAN KAMI (Angka 01-05) -->
+        <div class="vm-content-item" id="content-misi">
+          <h3 class="vm-content-title misi-title">Misi Perusahaan Kami</h3>
+          
+          <div class="misi-wrapper">
+            <!-- Baris Atas (01, 02, 03) -->
+            <div class="misi-row top-row">
+              <div class="misi-item">
+                <span class="misi-num">01</span>
+                <p class="misi-text">Menghadirkan Kebahagiaan Sejati, Menemani setiap langkah perjalanan Anda dengan kenyamanan dan makna terdalam yang menumbuhkan rasa syukur.</p>
+              </div>
+              <div class="misi-item">
+                <span class="misi-num">02</span>
+                <p class="misi-text">Mengukir Kenangan Abadi, Menciptakan momen-momen berharga yang kisahnya tetap hidup dan mengalir dalam doa, bahkan setelah perjalanan berakhir.</p>
+              </div>
+              <div class="misi-item">
+                <span class="misi-num">03</span>
+                <p class="misi-text">Menciptakan Kedamaian jiwa, Memastikan setiap momen ibadah dan petualangan berjalan tenang, selaras dengan esensi kehidupan yang lebih tinggi.</p>
+              </div>
+            </div>
+            <div class="misi-row bottom-row">
+              <div class="misi-item">
+                <span class="misi-num">04</span>
+                <p class="misi-text">Meraih Standar Tinggi, Terus berinovasi dan menghadirkan layanan personal demi meningkatkan mutu perjalanan secara berkelanjutan.</p>
+              </div>
+              <div class="misi-item">
+                <span class="misi-num">05</span>
+                <p class="misi-text">Menghidupkan Esensi Terbaik, Kami Menghadirkan esensi perjalanan spiritual yang sesungguhnya lewat perhatian detail dan ketulusan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content 3: FASILITAS -->
+        <div class="vm-content-item" id="content-fasilitas">
+          <h3 class="vm-content-title visi-title">Fasilitas Utama</h3>
+          <div class="visi-grid">
+            <div class="visi-card">
+              <h4>Akomodasi <span class="dot">•</span></h4>
+              <p>Hotel Bintang 5 Dekat Masjid</p>
+            </div>
+            <div class="visi-card">
+              <h4>Transportasi <span class="dot">•</span></h4>
+              <p>Bus Executive Full AC</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+    <hr class="vm-divider" />
+  </section>
+
+  <!-- SECTION: VALUE BEHIND OUR WORK -->
+  <section class="value-section">
+    <div class="value-container reveal">
+      <div class="value-header">
+        <h2 class="value-title">Value Behind Our Work</h2>
+        <p class="value-subtitle">
+          Nilai-nilai utama yang menjadi fondasi kami dalam menghadirkan pelayanan terbaik dan penuh keikhlasan bagi jamaah.
+        </p>
+      </div>
+
+      <div class="value-grid">
+        
+        <!-- Card 1 (Light) -->
+        <div class="value-card light-card">
+          <div class="value-icon"><i class="fa-solid fa-thumbs-up"></i></div>
+          <h3>Amanah & Terpercaya</h3>
+          <p>Jangan tunda niat mulia Anda. Nikmati kekhusyukan ibadah dengan layanan premium yang kami siapkan.</p>
+        </div>
+
+        <!-- Card 2 (Blue Pattern) -->
+        <div class="value-card blue-card">
+          <div class="value-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h3>Pelayanan Sepenuh Hati</h3>
+          <p>Jangan tunda niat mulia Anda. Nikmati kekhusyukan ibadah dengan layanan premium yang kami siapkan.</p>
+        </div>
+
+        <!-- Card 3 (Light) -->
+        <div class="value-card light-card">
+          <div class="value-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <h3>Transparan & Profesional</h3>
+          <p>Jangan tunda niat mulia Anda. Nikmati kekhusyukan ibadah dengan layanan premium yang kami siapkan.</p>
+        </div>
+
+        <!-- Card 4 (Blue Pattern) -->
+        <div class="value-card blue-card">
+          <div class="value-icon"><i class="fa-solid fa-star"></i></div>
+          <h3>Kualitas Berbintang</h3>
+          <p>Jangan tunda niat mulia Anda. Nikmati kekhusyukan ibadah dengan layanan premium yang kami siapkan.</p>
+        </div>
+
+        <!-- Card 5 (Light) -->
+        <div class="value-card light-card">
+          <div class="value-icon"><i class="fa-solid fa-fire"></i></div>
+          <h3>Inovasi Berkelanjutan</h3>
+          <p>Jangan tunda niat mulia Anda. Nikmati kekhusyukan ibadah dengan layanan premium yang kami siapkan.</p>
+        </div>
+
+        <!-- Card 6 (Blue Pattern) -->
+        <div class="value-card blue-card">
+          <div class="value-icon"><i class="fa-solid fa-heart"></i></div>
+          <h3>Kenyamanan Jamaah</h3>
+          <p>Jangan tunda niat mulia Anda. Nikmati kekhusyukan ibadah dengan layanan premium yang kami siapkan.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: FAQ (ACCORDION) -->
+  <section class="faq-section">
+    <div class="faq-container reveal">
+      <h2 class="faq-title">Frequently Asked Questions</h2>
+      <p class="faq-subtitle">
+        Temukan jawaban atas pertanyaan umum mengenai kemitraan dan layanan perjalanan ibadah bersama Rimena Journey.
+      </p>
+
+      <div class="faq-wrapper">
+        
+        <!-- Item 1 (Default Terbuka) -->
+        <div class="faq-item active">
+          <button class="faq-header">
+            <span>Apa peran Rimena Journey dalam layanan travel umroh?</span>
+            <span class="faq-icon"><i class="fa-solid fa-minus"></i></span>
+          </button>
+          <div class="faq-body">
+            <p>
+              <strong>RIMENA JOURNEY</strong> hadir sebagai mitra strategis B2B dalam penyelenggaraan perjalanan ibadah dan wisata religi global. Kami mengombinasikan keahlian tim profesional dengan ketulusan layanan untuk menghadirkan perjalanan spiritual yang aman, nyaman, dan berkesan bagi setiap mitra kami.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Layanan B2B apa saja yang disediakan?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <p>
+              Kami melayani penyediaan paket umroh konsorsium, Land Arrangement (LA) Makkah & Madinah, tiket pesawat group, hingga penanganan visa dan akomodasi terintegrasi untuk agen travel mitra.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Bagaimana cara menjadi mitra travel Rimena Journey?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <p>
+              Anda dapat menghubungi tim kami melalui tombol Konsultasi Gratis untuk pendaftaran kemitraan, diskusi kuota group, serta mendapatkan penawaran harga B2B khusus.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Apakah Rimena Journey mendampingi selama proses perjalanan?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <p>
+              Ya, kami menyediakan tim pendampingan profesional sejak persiapan keberangkatan, pelaksanaan ibadah di Tanah Suci, hingga kembali ke Tanah Air.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            <span>Apakah jadwal penerbangan dan fasilitas terjamin transparan?</span>
+            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-body">
+            <p>
+              Seluruh rincian maskapai, hotel, dan itinerari disampaikan secara terbuka sejak awal sesuai dengan komitmen transparansi layanan kami.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: KONSULTASI -->
+  <section class="consultation-section">
+    <div class="consultation-container reveal">
+      
+      <!-- Title dengan Aksen Garis -->
+      <div class="consultation-header">
+        <div class="title-wrapper">
+          <span class="vertical-line"></span>
+          <h2>Konsultasi</h2>
+        </div>
+        <div class="horizontal-line"></div>
+      </div>
+
+      <!-- Main Content Layout -->
+      <div class="consultation-content">
+        
+        <!-- Visual Side (Gambar + Backdrop Biru) -->
+        <div class="consultation-visual">
+          <div class="consultation-backdrop"></div>
+          <div class="consultation-image-card">
+            <!-- Ganti link gambar di bawah dengan aset foto kamu jika ada -->
+            <img src="image/db2b0ccf423b154aabc1ecc16d7618e7.jpg" alt="Konsultasi Ibadah Umroh" />
+          </div>
+        </div>
+
+        <!-- Text Side (Quote & Button) -->
+        <div class="consultation-text">
+          <blockquote class="consultation-quote">
+            "Konsultasikan rencana ibadah Anda bersama tim ahli kami yang berpengalaman mendampingi tamu Allah"
+          </blockquote>
+          
+          <a href="https://wa.me/6282379897898" class="btn-konsultasi-blue btn-cta-full" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION: CALL TO ACTION (CTA BANNER) -->
+  <section class="cta-section">
+    <div class="cta-container reveal">
+      <h2 class="cta-title">PANGGILAN BAITULLAH MENANTI</h2>
+      <p class="cta-subtitle">
+        Jangan tunda niat mulia Anda. Nikmati kekhusyukan ibadah dengan layanan premium yang kami siapkan khusus untuk Anda.
+      </p>
+      
+      <!-- Tombol Khusus Banner (Tetap Ada Tulisan di HP) -->
+      <a href="https://wa.me/6282379897898" class="btn-konsultasi-blue btn-cta-full" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis
+      </a>
+    </div>
+  </section>
+
+
+
+  <!-- FOOTER SECTION -->
+  <footer class="footer-section">
+    <div class="footer-container">
+      
+      <!-- Top Footer: 3 Kolom -->
+      <div class="footer-content">
+        
+        <!-- Kolom 1: Brand & Social Media -->
+        <div class="footer-col footer-brand">
+          <h3> <strong> PT. RIMENA JOURNEY INTERNATIONAL </strong> </h3>
+          <p>Jangan lewatkan informasi lainnya, melalui sosial media kami.</p>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/rimena.journey/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@rimena.journey" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/@rimena.journey" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.threads.com/@rimena.journey" target="_blank" rel="noopener noreferrer" aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
+          </div>
+        </div>
+
+        <!-- Kolom 2: Quick Links -->
+        <div class="footer-col footer-links">
+          <ul>
+            <li><a href="1index.html">Home</a></li>
+            <li><a href="paket.html">About</a></li>
+            <li><a href="1about.html">Services</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Informasi Kontak -->
+        <div class="footer-col footer-contact">
+          <p class="email">rimenajourneyinternational@gmail.com</p>
+          <p class="contact">+6283-7989-7898 / +966536442180</p>
+          <p class="location"><strong>Jl. Kebonhui, Cigugur Girang Kecamatan Parongpong, Kabupaten Bandung Barat, Jawa Barat, Indonesia 40599</strong></p>
+          <p><strong>8324 Aziziyah Dist, Makkah 24243, Arab Saudi</strong></p>
+        </div>
+
+      </div>
+
+      <!-- Garis Pembatas -->
+      <hr class="footer-divider" />
+
+      <!-- Bottom Footer: Copyright -->
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 - Rimena Journey International</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+
+  <script src="1script.js"></script>
+</body>
+</html>
